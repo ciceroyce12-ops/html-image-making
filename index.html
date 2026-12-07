@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Structural Model Results (S-O-R Framework)</title>
+  <title>Conceptual Framework (S-O-R Model)</title>
   <style>
     body {
       margin: 0;
@@ -21,13 +21,10 @@
   </style>
 </head>
 <body>
-  <svg viewBox="0 0 1160 620" xmlns="http://www.w3.org/2000/svg">
+  <svg viewBox="0 0 1160 600" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111" />
-      </marker>
-      <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-        <path d="M 0 1 L 10 5 L 0 9 z" fill="#555555" />
       </marker>
     </defs>
 
@@ -38,80 +35,52 @@
 
     <!-- Arrows -->
     <!-- H1: SMM -> PSI -->
-    <line x1="255" y1="285" x2="462" y2="152" stroke="#111111" stroke-width="2" marker-end="url(#arrow-solid)" />
+    <line x1="255" y1="285" x2="462" y2="152" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)" />
 
     <!-- H2: SMM -> CBE -->
-    <line x1="255" y1="355" x2="462" y2="488" stroke="#111111" stroke-width="2" marker-end="url(#arrow-solid)" />
+    <line x1="255" y1="355" x2="462" y2="488" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)" />
 
     <!-- H3: SMM -> PI (Straight Center Arrow) -->
-    <line x1="255" y1="320" x2="896" y2="320" stroke="#555555" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#arrow-dashed)" />
+    <line x1="255" y1="320" x2="896" y2="320" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)" />
 
     <!-- H4: PSI -> PI -->
-    <line x1="695" y1="152" x2="900" y2="285" stroke="#111111" stroke-width="2" marker-end="url(#arrow-solid)" />
+    <line x1="695" y1="152" x2="900" y2="285" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)" />
 
     <!-- H5: CBE -> PI -->
-    <line x1="695" y1="488" x2="900" y2="355" stroke="#111111" stroke-width="2" marker-end="url(#arrow-solid)" />
+    <line x1="695" y1="488" x2="900" y2="355" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)" />
 
-    <!-- Construct Boxes -->
+    <!-- Rectangular Construct Boxes -->
     <!-- SMM -->
-    <rect x="45" y="260" width="210" height="120" fill="#ffffff" stroke="#111111" stroke-width="2" />
-    <text x="150" y="302" text-anchor="middle" font-size="20" fill="#111111">Social Media</text>
-    <text x="150" y="328" text-anchor="middle" font-size="20" fill="#111111">Marketing</text>
-    <text x="150" y="354" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">(SMM)</text>
+    <rect x="45" y="260" width="210" height="120" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+    <text x="150" y="302" text-anchor="middle" font-size="21" fill="#111111">Social Media</text>
+    <text x="150" y="328" text-anchor="middle" font-size="21" fill="#111111">Marketing</text>
+    <text x="150" y="354" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">(SMM)</text>
 
     <!-- PSI -->
-    <rect x="465" y="85" width="230" height="125" fill="#ffffff" stroke="#111111" stroke-width="2" />
-    <text x="580" y="128" text-anchor="middle" font-size="20" fill="#111111">Parasocial</text>
-    <text x="580" y="154" text-anchor="middle" font-size="20" fill="#111111">Interaction</text>
-    <text x="580" y="180" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">(PSI)</text>
+    <rect x="465" y="85" width="230" height="125" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+    <text x="580" y="128" text-anchor="middle" font-size="21" fill="#111111">Parasocial</text>
+    <text x="580" y="154" text-anchor="middle" font-size="21" fill="#111111">Interaction</text>
+    <text x="580" y="180" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">(PSI)</text>
 
     <!-- CBE -->
-    <rect x="465" y="430" width="230" height="125" fill="#ffffff" stroke="#111111" stroke-width="2" />
-    <text x="580" y="473" text-anchor="middle" font-size="20" fill="#111111">Consumer Brand</text>
-    <text x="580" y="499" text-anchor="middle" font-size="20" fill="#111111">Engagement</text>
-    <text x="580" y="525" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">(CBE)</text>
+    <rect x="465" y="430" width="230" height="125" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+    <text x="580" y="473" text-anchor="middle" font-size="21" fill="#111111">Consumer Brand</text>
+    <text x="580" y="499" text-anchor="middle" font-size="21" fill="#111111">Engagement</text>
+    <text x="580" y="525" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">(CBE)</text>
 
     <!-- PI -->
-    <rect x="905" y="260" width="210" height="120" fill="#ffffff" stroke="#111111" stroke-width="2" />
-    <text x="1010" y="302" text-anchor="middle" font-size="20" fill="#111111">Purchase</text>
-    <text x="1010" y="328" text-anchor="middle" font-size="20" fill="#111111">Intention</text>
-    <text x="1010" y="354" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">(PI)</text>
+    <rect x="905" y="260" width="210" height="120" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+    <text x="1010" y="302" text-anchor="middle" font-size="21" fill="#111111">Purchase</text>
+    <text x="1010" y="328" text-anchor="middle" font-size="21" fill="#111111">Intention</text>
+    <text x="1010" y="354" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">(PI)</text>
 
-    <!-- Path Labels -->
-    <!-- H1 Label -->
-    <rect x="235" y="118" width="215" height="68" fill="#ffffff" fill-opacity="0.92" />
-    <text x="342" y="138" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111111">H1: Supported (Both)</text>
-    <text x="342" y="158" text-anchor="middle" font-size="14.5" fill="#111111">M: β = 0.522 (p = 0.000)</text>
-    <text x="342" y="177" text-anchor="middle" font-size="14.5" fill="#111111">F: β = 0.605 (p = 0.000)</text>
-
-    <!-- H2 Label -->
-    <rect x="235" y="452" width="215" height="68" fill="#ffffff" fill-opacity="0.92" />
-    <text x="342" y="472" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111111">H2: Supported (Both)</text>
-    <text x="342" y="492" text-anchor="middle" font-size="14.5" fill="#111111">M: β = 0.552 (p = 0.000)</text>
-    <text x="342" y="511" text-anchor="middle" font-size="14.5" fill="#111111">F: β = 0.571 (p = 0.000)</text>
-
-    <!-- H3 Label (Centered over straight middle arrow) -->
-    <rect x="465" y="283" width="230" height="72" fill="#ffffff" stroke="#cccccc" stroke-width="1" rx="4" />
-    <text x="580" y="304" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111111">H3: Rejected (Both)</text>
-    <text x="580" y="324" text-anchor="middle" font-size="14.5" fill="#111111">M: β = 0.106 (p = 0.316)</text>
-    <text x="580" y="343" text-anchor="middle" font-size="14.5" fill="#111111">F: β = 0.102 (p = 0.320)</text>
-
-    <!-- H4 Label -->
-    <rect x="708" y="118" width="228" height="68" fill="#ffffff" fill-opacity="0.92" />
-    <text x="822" y="138" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111111">H4: Supported (Female Only)</text>
-    <text x="822" y="158" text-anchor="middle" font-size="14.5" fill="#111111">M: β = 0.132 (p = 0.105, NS)</text>
-    <text x="822" y="177" text-anchor="middle" font-size="14.5" fill="#111111">F: β = 0.374 (p = 0.000)</text>
-
-    <!-- H5 Label -->
-    <rect x="708" y="452" width="228" height="68" fill="#ffffff" fill-opacity="0.92" />
-    <text x="822" y="472" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111111">H5: Supported (Both)</text>
-    <text x="822" y="492" text-anchor="middle" font-size="14.5" fill="#111111">M: β = 0.483 (p = 0.000)</text>
-    <text x="822" y="511" text-anchor="middle" font-size="14.5" fill="#111111">F: β = 0.200 (p = 0.044)</text>
-
-    <!-- Footer Note -->
-    <text x="580" y="598" text-anchor="middle" font-size="13.5" font-style="italic" fill="#333333">
-      Note: M = Male Cohort (n = 125); F = Female Cohort (n = 125); NS = Not Significant (p &gt; 0.05). Dashed line indicates non-significant direct path.
-    </text>
+    <!-- Clean Hypothesis Labels (H1 - H5) -->
+    <text x="342" y="202" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">H1</text>
+    <text x="342" y="452" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">H2</text>
+    <rect x="548" y="303" width="64" height="32" fill="#ffffff" />
+    <text x="580" y="326" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">H3</text>
+    <text x="815" y="202" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">H4</text>
+    <text x="815" y="452" text-anchor="middle" font-size="21" font-weight="bold" fill="#111111">H5</text>
   </svg>
 </body>
 </html>
