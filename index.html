@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Approval Page - Rois Ichlashul Amal</title>
+  <title>Supervisor Approval Page - Rois Ichlashul Amal</title>
   <style>
     @page {
       size: A4;
@@ -46,49 +46,29 @@
       margin: 0 auto 24px auto;
       max-width: 92%;
     }
-    .prepared-by {
+    .prepared-block {
       margin-bottom: 18px;
+    }
+    .prepared-block p {
+      margin: 0 0 2px 0;
     }
     .approval-statement {
       text-align: left;
-      margin-bottom: 28px;
+      margin-bottom: 36px;
     }
-    .committee-list {
-      list-style: none;
-      padding-left: 36px;
-      margin: 0 0 36px 0;
+    .signature-block {
+      width: 62%;
+      margin-left: auto;
+      text-align: left;
     }
-    .committee-item {
-      position: relative;
-      margin-bottom: 22px;
-    }
-    .committee-num {
-      position: absolute;
-      left: -22px;
-      top: 0;
-    }
-    .sig-line {
-      margin-bottom: 3px;
-    }
-    .role-line,
-    .nip-line {
-      padding-left: 8px;
-      margin-bottom: 2px;
-    }
-    .acknowledged-block {
-      text-align: center;
-      margin-top: 28px;
-      margin-bottom: 84px;
-    }
-    .acknowledged-block p {
+    .signature-block p {
       margin: 0 0 4px 0;
     }
-    .kaprodi-block {
-      text-align: center;
+    .sig-space {
+      height: 78px;
     }
-    .kaprodi-name {
-      font-weight: bold;
-      margin-bottom: 4px;
+    .supervisor-name {
+      text-decoration: underline;
     }
     @media print {
       body {
@@ -106,54 +86,32 @@
 </head>
 <body>
   <div class="page">
-    <div class="heading">APPROVAL PAGE</div>
+    <div class="heading">SUPERVISOR APPROVAL PAGE</div>
 
-    <div class="intro-label">A thesis entitled:</div>
+    <div class="intro-label">Herewith, the thesis entitled:</div>
 
     <div class="thesis-title">
       FROM SCREEN TO SUBSCRIPTION: MODELING PARASOCIAL INTERACTIONS, BRAND ENGAGEMENT, AND GENDER DYNAMICS IN INDONESIAN EDTECH TUTORING
     </div>
 
-    <div class="prepared-by">
-      Prepared by: <strong>ROIS ICHLASHUL AMAL (F0222206)</strong>
+    <div class="prepared-block">
+      <p>Prepared by:</p>
+      <p><strong>ROIS ICHLASHUL AMAL</strong></p>
+      <p><strong>F0222206</strong></p>
     </div>
 
     <div class="approval-statement">
-      Has been approved and submitted by the Thesis Examination Committee
-      of the Faculty of Economics and Business, Universitas Sebelas Maret
-      Surakarta, in partial fulfillment of the requirements for obtaining the Bachelor
-      of Management degree in the Management Study Program.
+      Has been approved and validated in accordance with the applicable
+      procedures and provisions, in line with the policies established by the
+      faculty and the university.
     </div>
 
-    <ul class="committee-list">
-      <li class="committee-item">
-        <span class="committee-num">1.</span>
-        <div class="sig-line">(____________________________________)</div>
-        <div class="role-line">Head of the Examination Committee</div>
-        <div class="nip-line">NIP.</div>
-      </li>
-      <li class="committee-item">
-        <span class="committee-num">2.</span>
-        <div class="sig-line">(____________________________________)</div>
-        <div class="role-line">Secretary</div>
-        <div class="nip-line">NIP.</div>
-      </li>
-      <li class="committee-item">
-        <span class="committee-num">3.</span>
-        <div class="sig-line">(____________________________________)</div>
-        <div class="role-line">Supervisor</div>
-        <div class="nip-line">NIP.</div>
-      </li>
-    </ul>
-
-    <div class="acknowledged-block">
-      <p>Acknowledged by,</p>
-      <p>Head of the Bachelor of Management Study Program</p>
-    </div>
-
-    <div class="kaprodi-block">
-      <div class="kaprodi-name">Dr. Sinto Sunaryo, S.E., M.Si., SHRM.CP</div>
-      <div>NIP. 197503062000122001</div>
+    <div class="signature-block">
+      <p>Surakarta, 11 December 2026</p>
+      <p>Thesis Supervisor</p>
+      <div class="sig-space"></div>
+      <p class="supervisor-name">Catur Sugiarto S.E., M.SM.,M.Rech.,Ph.D.,CDMP.,CPM</p>
+      <p>NIP. 198305082014041001</p>
     </div>
   </div>
 </body>
