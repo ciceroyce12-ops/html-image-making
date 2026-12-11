@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Statement of Originality - Rois Ichlashul Amal</title>
+  <title>Approval Page - Rois Ichlashul Amal</title>
   <style>
     @page {
       size: A4;
@@ -46,26 +46,49 @@
       margin: 0 auto 24px auto;
       max-width: 92%;
     }
-    .written-by {
+    .prepared-by {
       margin-bottom: 18px;
     }
-    .statement-text {
+    .approval-statement {
       text-align: left;
-      margin-bottom: 36px;
+      margin-bottom: 28px;
     }
-    .signature-block {
-      width: 52%;
-      margin-left: auto;
-      text-align: left;
+    .committee-list {
+      list-style: none;
+      padding-left: 36px;
+      margin: 0 0 36px 0;
     }
-    .signature-block p {
+    .committee-item {
+      position: relative;
+      margin-bottom: 22px;
+    }
+    .committee-num {
+      position: absolute;
+      left: -22px;
+      top: 0;
+    }
+    .sig-line {
+      margin-bottom: 3px;
+    }
+    .role-line,
+    .nip-line {
+      padding-left: 8px;
+      margin-bottom: 2px;
+    }
+    .acknowledged-block {
+      text-align: center;
+      margin-top: 28px;
+      margin-bottom: 84px;
+    }
+    .acknowledged-block p {
       margin: 0 0 4px 0;
     }
-    .sig-space {
-      height: 78px;
+    .kaprodi-block {
+      text-align: center;
     }
-    .author-name {
-      text-decoration: underline;
+    .kaprodi-name {
+      font-weight: bold;
+      margin-bottom: 4px;
     }
     @media print {
       body {
@@ -83,7 +106,7 @@
 </head>
 <body>
   <div class="page">
-    <div class="heading">STATEMENT OF ORIGINALITY</div>
+    <div class="heading">APPROVAL PAGE</div>
 
     <div class="intro-label">A thesis entitled:</div>
 
@@ -91,22 +114,46 @@
       FROM SCREEN TO SUBSCRIPTION: MODELING PARASOCIAL INTERACTIONS, BRAND ENGAGEMENT, AND GENDER DYNAMICS IN INDONESIAN EDTECH TUTORING
     </div>
 
-    <div class="written-by">
-      Written by: <strong>ROIS ICHLASHUL AMAL (F0222206)</strong>
+    <div class="prepared-by">
+      Prepared by: <strong>ROIS ICHLASHUL AMAL (F0222206)</strong>
     </div>
 
-    <div class="statement-text">
-      This is my own original work, and all sources, whether quoted or referred
-      to, have been properly acknowledged. Should it later be proven that this
-      statement is untrue, I am willing to accept the academic sanctions in
-      accordance with the prevailing regulations.
+    <div class="approval-statement">
+      Has been approved and submitted by the Thesis Examination Committee
+      of the Faculty of Economics and Business, Universitas Sebelas Maret
+      Surakarta, in partial fulfillment of the requirements for obtaining the Bachelor
+      of Management degree in the Management Study Program.
     </div>
 
-    <div class="signature-block">
-      <p>Surakarta, 11 December 2026</p>
-      <div class="sig-space"></div>
-      <p class="author-name">ROIS ICHLASHUL AMAL</p>
-      <p>NIM. F0222206</p>
+    <ul class="committee-list">
+      <li class="committee-item">
+        <span class="committee-num">1.</span>
+        <div class="sig-line">(____________________________________)</div>
+        <div class="role-line">Head of the Examination Committee</div>
+        <div class="nip-line">NIP.</div>
+      </li>
+      <li class="committee-item">
+        <span class="committee-num">2.</span>
+        <div class="sig-line">(____________________________________)</div>
+        <div class="role-line">Secretary</div>
+        <div class="nip-line">NIP.</div>
+      </li>
+      <li class="committee-item">
+        <span class="committee-num">3.</span>
+        <div class="sig-line">(____________________________________)</div>
+        <div class="role-line">Supervisor</div>
+        <div class="nip-line">NIP.</div>
+      </li>
+    </ul>
+
+    <div class="acknowledged-block">
+      <p>Acknowledged by,</p>
+      <p>Head of the Bachelor of Management Study Program</p>
+    </div>
+
+    <div class="kaprodi-block">
+      <div class="kaprodi-name">Dr. Sinto Sunaryo, S.E., M.Si., SHRM.CP</div>
+      <div>NIP. 197503062000122001</div>
     </div>
   </div>
 </body>
